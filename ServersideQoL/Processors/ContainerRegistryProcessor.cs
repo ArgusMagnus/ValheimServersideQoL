@@ -192,7 +192,6 @@ public sealed class ContainerRegistryProcessor : Processor<ContainerRegistryProc
     readonly ServersideQoLZDO _zdo = zdo;
     readonly Container _container = container;
 
-    List<ItemDrop.ItemData>? _items;
     uint _dataRevision = uint.MaxValue;
     byte[]? _data;
 
@@ -218,10 +217,7 @@ public sealed class ContainerRegistryProcessor : Processor<ContainerRegistryProc
       var w = fields.GetInt(static () => x => x.m_width);
       var h = fields.GetInt(static () => x => x.m_height);
       if (_inventory is null || _inventory.GetWidth() != w || _inventory.GetHeight() != h)
-      {
         _inventory = new(_container.m_name, _container.m_bkg, w, h);
-        _items = null;
-      }
 
       if (data is not { Length: > 0 })
         _inventory.m_inventory.Clear();

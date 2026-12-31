@@ -63,11 +63,12 @@ public sealed class PlayerProcessor : Processor<ProcessorPrefabInfo<global::Play
 
   void OnPlayerItemUsed(PlayerState state, string animationTriggerName)
   {
+    /// might be better to check <see cref="ItemDrop.ItemData.SharedData.m_skillType"/> of <see cref="PlayerState.LastUsedItem"/>, but that probably won't work for woodcutting
     static bool CheckStamina(string triggerName) => triggerName switch
     {
       "swing_pickaxe" => Config.Instance.InfiniteMiningStamina.Value,
       "swing_hammer" => Config.Instance.InfiniteBuildingStamina.Value,
-      "swing_hoe" or "scything" => Config.Instance.InfiniteFarmingStamina.Value,
+      "swing_hoe" or "scything" or "shovel0" => Config.Instance.InfiniteFarmingStamina.Value,
       "swing_axe0" or "battleaxe_attack0" or "dualaxes0" => Config.Instance.InfiniteWoodCuttingStamina.Value,
       _ => false,
     };

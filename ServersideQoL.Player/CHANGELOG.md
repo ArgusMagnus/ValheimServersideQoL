@@ -1,3 +1,6 @@
+### v2.6.3
+- Added infinite farming stamina for snow shoveling
+
 ### v2.6.1
 - Improved compatiblity with [ObliteratorOfPotential](https://valheim.hexium.gg/mods/ArgusMagnus/ServersideQoL_ObliteratorOfPotential)
 
