@@ -7657,7 +7657,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_targetNonPlayerBuilt|System.Boolean|True|
-|m_name|System.String|$piece_darkwoodbeam67|
+|m_name|System.String|$piece_darkwoodbeam_67|
 |m_description|System.String|$piece_darkwoodpoles_description|
 |m_enabled|System.Boolean|True|
 |m_isUpgrade|System.Boolean|False|

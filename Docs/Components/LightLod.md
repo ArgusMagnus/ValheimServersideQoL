@@ -115,7 +115,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -124,16 +124,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
-|m_shadowLod|System.Boolean|False|
-|m_shadowDistance|System.Single|20|
-
-## AtgeirGold_FrostFire: Point light
-
-|Field|Type|Default Value|
-|-----|----|-------------|
-|m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -143,6 +134,15 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
 |m_lightDistance|System.Single|15|
+|m_shadowLod|System.Boolean|False|
+|m_shadowDistance|System.Single|20|
+
+## AtgeirGold_FrostFire: Point light
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_lightLod|System.Boolean|True|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -304,7 +304,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -313,7 +313,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -421,7 +421,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -430,7 +430,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -619,7 +619,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -628,7 +628,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -682,7 +682,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -691,7 +691,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -862,7 +862,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -871,7 +871,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -1303,8 +1303,8 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
-|m_shadowLod|System.Boolean|True|
+|m_lightDistance|System.Single|15|
+|m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
 ## FW_StaffFireball: Point light
@@ -1312,8 +1312,8 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
-|m_shadowLod|System.Boolean|False|
+|m_lightDistance|System.Single|40|
+|m_shadowLod|System.Boolean|True|
 |m_shadowDistance|System.Single|20|
 
 ## FW_StaffLightning: Point light
@@ -1510,7 +1510,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -1519,7 +1519,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -1645,7 +1645,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -1654,7 +1654,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -1690,7 +1690,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -1699,7 +1699,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -1920,6 +1920,15 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_shadowDistance|System.Single|20|
 
 ## Pickable_DvergrLantern: Point Light
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_lightLod|System.Boolean|True|
+|m_lightDistance|System.Single|30|
+|m_shadowLod|System.Boolean|True|
+|m_shadowDistance|System.Single|10|
+
+## Pickable_Forestlantern: Point Light
 
 |Field|Type|Default Value|
 |-----|----|-------------|
@@ -2302,7 +2311,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -2311,7 +2320,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -2572,7 +2581,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -2581,16 +2590,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
-|m_shadowLod|System.Boolean|False|
-|m_shadowDistance|System.Single|20|
-
-## SpearSplitner_Nature: Point light
-
-|Field|Type|Default Value|
-|-----|----|-------------|
-|m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -2600,6 +2600,15 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
 |m_lightDistance|System.Single|15|
+|m_shadowLod|System.Boolean|False|
+|m_shadowDistance|System.Single|20|
+
+## SpearSplitner_Nature: Point light
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_lightLod|System.Boolean|True|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -2662,7 +2671,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -2671,16 +2680,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
-|m_shadowLod|System.Boolean|False|
-|m_shadowDistance|System.Single|20|
-
-## StaffIceShards: Point light
-
-|Field|Type|Default Value|
-|-----|----|-------------|
-|m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -2691,6 +2691,15 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_lightLod|System.Boolean|True|
 |m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|True|
+|m_shadowDistance|System.Single|20|
+
+## StaffIceShards: Point light
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_lightLod|System.Boolean|True|
+|m_lightDistance|System.Single|15|
+|m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
 ## StaffLightning: Point light
@@ -2842,7 +2851,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -2851,7 +2860,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -2878,8 +2887,8 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
-|m_shadowLod|System.Boolean|False|
+|m_lightDistance|System.Single|30|
+|m_shadowLod|System.Boolean|True|
 |m_shadowDistance|System.Single|20|
 
 ## SwordMistwalker: Point light
@@ -2887,8 +2896,8 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|30|
-|m_shadowLod|System.Boolean|True|
+|m_lightDistance|System.Single|15|
+|m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
 ## SwordNiedhogg: Point light
@@ -2914,7 +2923,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -2923,7 +2932,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -2995,7 +3004,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -3004,7 +3013,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -3058,7 +3067,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|15|
+|m_lightDistance|System.Single|40|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 
@@ -3067,7 +3076,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_lightLod|System.Boolean|True|
-|m_lightDistance|System.Single|40|
+|m_lightDistance|System.Single|15|
 |m_shadowLod|System.Boolean|False|
 |m_shadowDistance|System.Single|20|
 

@@ -1479,6 +1479,13 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_spawnYOffset|System.Single|0.5|
 |m_spawnYStep|System.Single|0.3|
 
+## Pickable_Forestlantern: Pickable_Forestlantern
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_spawnYOffset|System.Single|3|
+|m_spawnYStep|System.Single|0.3|
+
 ## Pickable_MountainCaveCrystal: Pickable_MountainCaveCrystal
 
 |Field|Type|Default Value|

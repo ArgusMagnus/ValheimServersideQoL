@@ -4337,125 +4337,6 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_hitEffectBigThreshold|System.Single|0|
 |m_hitEffectBuildUpThreshold|System.Single|0|
 
-## prop_itemstand: prop_itemstand
-
-|Field|Type|Default Value|
-|-----|----|-------------|
-|m_health|System.Single|10|
-|m_minDamageTreshold|System.Single|0|
-|m_minToolTier|System.Int32|0|
-|m_hitNoise|System.Single|0|
-|m_destroyNoise|System.Single|0|
-|m_triggerPrivateArea|System.Boolean|False|
-|m_ttl|System.Single|0|
-|m_spawnWhenDamaged|UnityEngine.GameObject|*null*|
-|m_spawnWhenDestroyed|UnityEngine.GameObject|*null*|
-|m_autoCreateFragments|System.Boolean|False|
-|m_hitEffectBigThreshold|System.Single|0|
-|m_hitEffectBuildUpThreshold|System.Single|0|
-
-## prop_itemstand_TrophyDraugrElite: prop_itemstand_TrophyDraugrElite
-
-|Field|Type|Default Value|
-|-----|----|-------------|
-|m_health|System.Single|10|
-|m_minDamageTreshold|System.Single|0|
-|m_minToolTier|System.Int32|0|
-|m_hitNoise|System.Single|0|
-|m_destroyNoise|System.Single|0|
-|m_triggerPrivateArea|System.Boolean|False|
-|m_ttl|System.Single|0|
-|m_spawnWhenDamaged|UnityEngine.GameObject|*null*|
-|m_spawnWhenDestroyed|UnityEngine.GameObject|*null*|
-|m_autoCreateFragments|System.Boolean|False|
-|m_hitEffectBigThreshold|System.Single|0|
-|m_hitEffectBuildUpThreshold|System.Single|0|
-
-## prop_itemstand_TrophyGoblinBrute: prop_itemstand_TrophyGoblinBrute
-
-|Field|Type|Default Value|
-|-----|----|-------------|
-|m_health|System.Single|10|
-|m_minDamageTreshold|System.Single|0|
-|m_minToolTier|System.Int32|0|
-|m_hitNoise|System.Single|0|
-|m_destroyNoise|System.Single|0|
-|m_triggerPrivateArea|System.Boolean|False|
-|m_ttl|System.Single|0|
-|m_spawnWhenDamaged|UnityEngine.GameObject|*null*|
-|m_spawnWhenDestroyed|UnityEngine.GameObject|*null*|
-|m_autoCreateFragments|System.Boolean|False|
-|m_hitEffectBigThreshold|System.Single|0|
-|m_hitEffectBuildUpThreshold|System.Single|0|
-
-## prop_itemstand_TrophyGoblinShaman: prop_itemstand_TrophyGoblinShaman
-
-|Field|Type|Default Value|
-|-----|----|-------------|
-|m_health|System.Single|10|
-|m_minDamageTreshold|System.Single|0|
-|m_minToolTier|System.Int32|0|
-|m_hitNoise|System.Single|0|
-|m_destroyNoise|System.Single|0|
-|m_triggerPrivateArea|System.Boolean|False|
-|m_ttl|System.Single|0|
-|m_spawnWhenDamaged|UnityEngine.GameObject|*null*|
-|m_spawnWhenDestroyed|UnityEngine.GameObject|*null*|
-|m_autoCreateFragments|System.Boolean|False|
-|m_hitEffectBigThreshold|System.Single|0|
-|m_hitEffectBuildUpThreshold|System.Single|0|
-
-## prop_itemstand_TrophyGreydwarf: prop_itemstand_TrophyGreydwarf
-
-|Field|Type|Default Value|
-|-----|----|-------------|
-|m_health|System.Single|10|
-|m_minDamageTreshold|System.Single|0|
-|m_minToolTier|System.Int32|0|
-|m_hitNoise|System.Single|0|
-|m_destroyNoise|System.Single|0|
-|m_triggerPrivateArea|System.Boolean|False|
-|m_ttl|System.Single|0|
-|m_spawnWhenDamaged|UnityEngine.GameObject|*null*|
-|m_spawnWhenDestroyed|UnityEngine.GameObject|*null*|
-|m_autoCreateFragments|System.Boolean|False|
-|m_hitEffectBigThreshold|System.Single|0|
-|m_hitEffectBuildUpThreshold|System.Single|0|
-
-## prop_itemstand_TrophyGreydwarfBrute: prop_itemstand_TrophyGreydwarfBrute
-
-|Field|Type|Default Value|
-|-----|----|-------------|
-|m_health|System.Single|10|
-|m_minDamageTreshold|System.Single|0|
-|m_minToolTier|System.Int32|0|
-|m_hitNoise|System.Single|0|
-|m_destroyNoise|System.Single|0|
-|m_triggerPrivateArea|System.Boolean|False|
-|m_ttl|System.Single|0|
-|m_spawnWhenDamaged|UnityEngine.GameObject|*null*|
-|m_spawnWhenDestroyed|UnityEngine.GameObject|*null*|
-|m_autoCreateFragments|System.Boolean|False|
-|m_hitEffectBigThreshold|System.Single|0|
-|m_hitEffectBuildUpThreshold|System.Single|0|
-
-## prop_itemstand_TrophySeekerBrute: prop_itemstand_TrophySeekerBrute
-
-|Field|Type|Default Value|
-|-----|----|-------------|
-|m_health|System.Single|10|
-|m_minDamageTreshold|System.Single|0|
-|m_minToolTier|System.Int32|0|
-|m_hitNoise|System.Single|0|
-|m_destroyNoise|System.Single|0|
-|m_triggerPrivateArea|System.Boolean|False|
-|m_ttl|System.Single|0|
-|m_spawnWhenDamaged|UnityEngine.GameObject|*null*|
-|m_spawnWhenDestroyed|UnityEngine.GameObject|*null*|
-|m_autoCreateFragments|System.Boolean|False|
-|m_hitEffectBigThreshold|System.Single|0|
-|m_hitEffectBuildUpThreshold|System.Single|0|
-
 ## prop_piece_bench_runed: prop_piece_bench_runed
 
 |Field|Type|Default Value|
@@ -4643,23 +4524,6 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_hitEffectBigThreshold|System.Single|0|
 |m_hitEffectBuildUpThreshold|System.Single|0|
 
-## prop_Tankard: prop_Tankard
-
-|Field|Type|Default Value|
-|-----|----|-------------|
-|m_health|System.Single|10|
-|m_minDamageTreshold|System.Single|0|
-|m_minToolTier|System.Int32|0|
-|m_hitNoise|System.Single|0|
-|m_destroyNoise|System.Single|0|
-|m_triggerPrivateArea|System.Boolean|False|
-|m_ttl|System.Single|0|
-|m_spawnWhenDamaged|UnityEngine.GameObject|*null*|
-|m_spawnWhenDestroyed|UnityEngine.GameObject|*null*|
-|m_autoCreateFragments|System.Boolean|False|
-|m_hitEffectBigThreshold|System.Single|0|
-|m_hitEffectBuildUpThreshold|System.Single|0|
-
 ## prop_wood_stack: prop_wood_stack
 
 |Field|Type|Default Value|
@@ -4817,7 +4681,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 
 |Field|Type|Default Value|
 |-----|----|-------------|
-|m_health|System.Single|200|
+|m_health|System.Single|100|
 |m_minDamageTreshold|System.Single|0|
 |m_minToolTier|System.Int32|0|
 |m_hitNoise|System.Single|0|
@@ -4834,7 +4698,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 
 |Field|Type|Default Value|
 |-----|----|-------------|
-|m_health|System.Single|200|
+|m_health|System.Single|50|
 |m_minDamageTreshold|System.Single|0|
 |m_minToolTier|System.Int32|0|
 |m_hitNoise|System.Single|0|

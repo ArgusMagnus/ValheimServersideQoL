@@ -41,6 +41,7 @@
 |CookingStation|RPC_AddFuel|Int64 sender|
 |CookingStation|RPC_AddItem|Int64 sender, String itemName, Boolean cheated|
 |CookingStation|RPC_RemoveDoneItem|Int64 sender, Vector3 userPoint, Int32 amount|
+|CookingStation|RPC_SetCrafterStat|Int64 sender, Int64 crafterId, String itemName|
 |CookingStation|RPC_SetSlotVisual|Int64 sender, Int32 slot, String item|
 |DamageText|RPC_DamageText|Int64 sender, ZPackage pkg|
 |Destructible|RPC_CreateFragments|Int64 peer|

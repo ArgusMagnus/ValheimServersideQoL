@@ -1028,6 +1028,33 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_maxLevelBonusChance|System.Single|0.25|
 |m_bonusYieldAmount|System.Int32|1|
 
+## Pickable_Forestlantern: Pickable_Forestlantern
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_hideWhenPicked|UnityEngine.GameObject|default|
+|m_itemPrefab|UnityEngine.GameObject|Lantern_DN|
+|m_loopAudioSource|UnityEngine.GameObject|*null*|
+|m_amount|System.Int32|1|
+|m_minAmountScaled|System.Int32|1|
+|m_dontScale|System.Boolean|False|
+|m_overrideName|System.String||
+|m_respawnTimeMinutes|System.Single|60|
+|m_respawnTimeInitMin|System.Single|0|
+|m_respawnTimeInitMax|System.Single|0|
+|m_hoverOffset|System.Single|0|
+|m_spawnOffset|System.Single|2.7|
+|m_spawnOffsetLocalTransform|System.Boolean|False|
+|m_pickEffectAtSpawnPoint|System.Boolean|True|
+|m_useInteractAnimation|System.Boolean|True|
+|m_tarPreventsPicking|System.Boolean|False|
+|m_aggravateRange|System.Single|0|
+|m_defaultPicked|System.Boolean|False|
+|m_defaultEnabled|System.Boolean|True|
+|m_harvestable|System.Boolean|False|
+|m_maxLevelBonusChance|System.Single|0.25|
+|m_bonusYieldAmount|System.Int32|1|
+
 ## Pickable_FrostCoreHanger: Pickable_FrostCoreHanger
 
 |Field|Type|Default Value|

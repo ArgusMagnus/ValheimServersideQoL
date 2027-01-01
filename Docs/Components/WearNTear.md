@@ -2706,7 +2706,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_ashDamageResist|System.Boolean|False|
 |m_burnable|System.Boolean|True|
 |m_supports|System.Boolean|True|
-|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_comOffset|UnityEngine.Vector3|(0.00, -1.00, 0.00)|
 |m_forceCorrectCOMCalculation|System.Boolean|False|
 |m_staticPosition|System.Boolean|True|
 |m_requiredPersistentEvent|System.String||
@@ -3346,7 +3346,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_ashDamageResist|System.Boolean|False|
 |m_burnable|System.Boolean|True|
 |m_supports|System.Boolean|True|
-|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_comOffset|UnityEngine.Vector3|(0.00, 1.00, 0.00)|
 |m_forceCorrectCOMCalculation|System.Boolean|False|
 |m_staticPosition|System.Boolean|True|
 |m_requiredPersistentEvent|System.String||
@@ -7282,7 +7282,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_ashDamageResist|System.Boolean|False|
 |m_burnable|System.Boolean|True|
 |m_supports|System.Boolean|True|
-|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_comOffset|UnityEngine.Vector3|(0.00, 1.00, 0.00)|
 |m_forceCorrectCOMCalculation|System.Boolean|False|
 |m_staticPosition|System.Boolean|True|
 |m_requiredPersistentEvent|System.String||
@@ -13826,6 +13826,38 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_triggerPrivateArea|System.Boolean|True|
 |m_autoCreateFragments|System.Boolean|False|
 
+## Pickable_Forestlantern: Pickable_Forestlantern
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_new|UnityEngine.GameObject|lantern_standing|
+|m_worn|UnityEngine.GameObject|lantern_standing|
+|m_broken|UnityEngine.GameObject|lantern_standing|
+|m_wet|UnityEngine.GameObject|*null*|
+|m_noRoofWear|System.Boolean|False|
+|m_roofCheckOffset|System.Single|0|
+|m_noSupportWear|System.Boolean|True|
+|m_snowDamageImmune|System.Boolean|False|
+|m_ashDamageImmune|System.Boolean|False|
+|m_ashDamageResist|System.Boolean|False|
+|m_burnable|System.Boolean|False|
+|m_supports|System.Boolean|False|
+|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_forceCorrectCOMCalculation|System.Boolean|False|
+|m_staticPosition|System.Boolean|True|
+|m_requiredPersistentEvent|System.String||
+|m_takeDamageIfInsideEvent|System.Boolean|False|
+|m_eventDamage|System.Single|25|
+|m_eventDamageDeviation|System.Single|10|
+|m_snowBuildup|System.Single|0|
+|m_outsideRequiredBiomeDamage|System.Single|25|
+|m_health|System.Single|200|
+|m_minToolTier|System.Int32|0|
+|m_hitNoise|System.Single|0|
+|m_destroyNoise|System.Single|0|
+|m_triggerPrivateArea|System.Boolean|True|
+|m_autoCreateFragments|System.Boolean|True|
+
 ## piece_ArcheryTarget: piece_ArcheryTarget
 
 |Field|Type|Default Value|
@@ -14826,7 +14858,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_worn|UnityEngine.GameObject|new|
 |m_broken|UnityEngine.GameObject|new|
 |m_wet|UnityEngine.GameObject|*null*|
-|m_noRoofWear|System.Boolean|False|
+|m_noRoofWear|System.Boolean|True|
 |m_roofCheckOffset|System.Single|0|
 |m_noSupportWear|System.Boolean|True|
 |m_snowDamageImmune|System.Boolean|False|
@@ -15850,7 +15882,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_worn|UnityEngine.GameObject|worn|
 |m_broken|UnityEngine.GameObject|Broken|
 |m_wet|UnityEngine.GameObject|*null*|
-|m_noRoofWear|System.Boolean|True|
+|m_noRoofWear|System.Boolean|False|
 |m_roofCheckOffset|System.Single|0|
 |m_noSupportWear|System.Boolean|True|
 |m_snowDamageImmune|System.Boolean|False|
@@ -15978,7 +16010,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_worn|UnityEngine.GameObject|worn|
 |m_broken|UnityEngine.GameObject|broken|
 |m_wet|UnityEngine.GameObject|*null*|
-|m_noRoofWear|System.Boolean|False|
+|m_noRoofWear|System.Boolean|True|
 |m_roofCheckOffset|System.Single|0|
 |m_noSupportWear|System.Boolean|True|
 |m_snowDamageImmune|System.Boolean|False|
@@ -16458,7 +16490,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_worn|UnityEngine.GameObject|worn|
 |m_broken|UnityEngine.GameObject|broken|
 |m_wet|UnityEngine.GameObject|*null*|
-|m_noRoofWear|System.Boolean|True|
+|m_noRoofWear|System.Boolean|False|
 |m_roofCheckOffset|System.Single|0|
 |m_noSupportWear|System.Boolean|True|
 |m_snowDamageImmune|System.Boolean|False|
@@ -16490,7 +16522,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_worn|UnityEngine.GameObject|worn|
 |m_broken|UnityEngine.GameObject|broken|
 |m_wet|UnityEngine.GameObject|*null*|
-|m_noRoofWear|System.Boolean|True|
+|m_noRoofWear|System.Boolean|False|
 |m_roofCheckOffset|System.Single|0|
 |m_noSupportWear|System.Boolean|True|
 |m_snowDamageImmune|System.Boolean|False|
@@ -17194,7 +17226,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_worn|UnityEngine.GameObject|default|
 |m_broken|UnityEngine.GameObject|default|
 |m_wet|UnityEngine.GameObject|*null*|
-|m_noRoofWear|System.Boolean|False|
+|m_noRoofWear|System.Boolean|True|
 |m_roofCheckOffset|System.Single|0|
 |m_noSupportWear|System.Boolean|True|
 |m_snowDamageImmune|System.Boolean|False|
@@ -18538,7 +18570,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_worn|UnityEngine.GameObject|new|
 |m_broken|UnityEngine.GameObject|new|
 |m_wet|UnityEngine.GameObject|*null*|
-|m_noRoofWear|System.Boolean|True|
+|m_noRoofWear|System.Boolean|False|
 |m_roofCheckOffset|System.Single|0|
 |m_noSupportWear|System.Boolean|True|
 |m_snowDamageImmune|System.Boolean|False|
@@ -18922,10 +18954,10 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_worn|UnityEngine.GameObject|*null*|
 |m_broken|UnityEngine.GameObject|*null*|
 |m_wet|UnityEngine.GameObject|*null*|
-|m_noRoofWear|System.Boolean|True|
+|m_noRoofWear|System.Boolean|False|
 |m_roofCheckOffset|System.Single|0|
 |m_noSupportWear|System.Boolean|True|
-|m_snowDamageImmune|System.Boolean|False|
+|m_snowDamageImmune|System.Boolean|True|
 |m_ashDamageImmune|System.Boolean|False|
 |m_ashDamageResist|System.Boolean|True|
 |m_burnable|System.Boolean|False|
@@ -18954,10 +18986,10 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_worn|UnityEngine.GameObject|*null*|
 |m_broken|UnityEngine.GameObject|*null*|
 |m_wet|UnityEngine.GameObject|*null*|
-|m_noRoofWear|System.Boolean|True|
+|m_noRoofWear|System.Boolean|False|
 |m_roofCheckOffset|System.Single|0|
 |m_noSupportWear|System.Boolean|True|
-|m_snowDamageImmune|System.Boolean|False|
+|m_snowDamageImmune|System.Boolean|True|
 |m_ashDamageImmune|System.Boolean|False|
 |m_ashDamageResist|System.Boolean|True|
 |m_burnable|System.Boolean|False|
@@ -19105,6 +19137,262 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_destroyNoise|System.Single|0|
 |m_triggerPrivateArea|System.Boolean|True|
 |m_autoCreateFragments|System.Boolean|False|
+
+## prop_itemstand: prop_itemstand
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_new|UnityEngine.GameObject|*null*|
+|m_worn|UnityEngine.GameObject|*null*|
+|m_broken|UnityEngine.GameObject|*null*|
+|m_wet|UnityEngine.GameObject|*null*|
+|m_noRoofWear|System.Boolean|True|
+|m_roofCheckOffset|System.Single|0|
+|m_noSupportWear|System.Boolean|True|
+|m_snowDamageImmune|System.Boolean|True|
+|m_ashDamageImmune|System.Boolean|False|
+|m_ashDamageResist|System.Boolean|False|
+|m_burnable|System.Boolean|True|
+|m_supports|System.Boolean|True|
+|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_forceCorrectCOMCalculation|System.Boolean|False|
+|m_staticPosition|System.Boolean|True|
+|m_requiredPersistentEvent|System.String||
+|m_takeDamageIfInsideEvent|System.Boolean|False|
+|m_eventDamage|System.Single|25|
+|m_eventDamageDeviation|System.Single|10|
+|m_snowBuildup|System.Single|0|
+|m_outsideRequiredBiomeDamage|System.Single|25|
+|m_health|System.Single|50|
+|m_minToolTier|System.Int32|0|
+|m_hitNoise|System.Single|0|
+|m_destroyNoise|System.Single|0|
+|m_triggerPrivateArea|System.Boolean|True|
+|m_autoCreateFragments|System.Boolean|True|
+
+## prop_itemstand_TrophyDraugrElite: prop_itemstand_TrophyDraugrElite
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_new|UnityEngine.GameObject|*null*|
+|m_worn|UnityEngine.GameObject|*null*|
+|m_broken|UnityEngine.GameObject|*null*|
+|m_wet|UnityEngine.GameObject|*null*|
+|m_noRoofWear|System.Boolean|True|
+|m_roofCheckOffset|System.Single|0|
+|m_noSupportWear|System.Boolean|True|
+|m_snowDamageImmune|System.Boolean|True|
+|m_ashDamageImmune|System.Boolean|False|
+|m_ashDamageResist|System.Boolean|False|
+|m_burnable|System.Boolean|True|
+|m_supports|System.Boolean|True|
+|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_forceCorrectCOMCalculation|System.Boolean|False|
+|m_staticPosition|System.Boolean|True|
+|m_requiredPersistentEvent|System.String||
+|m_takeDamageIfInsideEvent|System.Boolean|False|
+|m_eventDamage|System.Single|25|
+|m_eventDamageDeviation|System.Single|10|
+|m_snowBuildup|System.Single|0|
+|m_outsideRequiredBiomeDamage|System.Single|25|
+|m_health|System.Single|50|
+|m_minToolTier|System.Int32|0|
+|m_hitNoise|System.Single|0|
+|m_destroyNoise|System.Single|0|
+|m_triggerPrivateArea|System.Boolean|True|
+|m_autoCreateFragments|System.Boolean|True|
+
+## prop_itemstand_TrophyGoblinBrute: prop_itemstand_TrophyGoblinBrute
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_new|UnityEngine.GameObject|*null*|
+|m_worn|UnityEngine.GameObject|*null*|
+|m_broken|UnityEngine.GameObject|*null*|
+|m_wet|UnityEngine.GameObject|*null*|
+|m_noRoofWear|System.Boolean|True|
+|m_roofCheckOffset|System.Single|0|
+|m_noSupportWear|System.Boolean|True|
+|m_snowDamageImmune|System.Boolean|True|
+|m_ashDamageImmune|System.Boolean|False|
+|m_ashDamageResist|System.Boolean|False|
+|m_burnable|System.Boolean|True|
+|m_supports|System.Boolean|True|
+|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_forceCorrectCOMCalculation|System.Boolean|False|
+|m_staticPosition|System.Boolean|True|
+|m_requiredPersistentEvent|System.String||
+|m_takeDamageIfInsideEvent|System.Boolean|False|
+|m_eventDamage|System.Single|25|
+|m_eventDamageDeviation|System.Single|10|
+|m_snowBuildup|System.Single|0|
+|m_outsideRequiredBiomeDamage|System.Single|25|
+|m_health|System.Single|50|
+|m_minToolTier|System.Int32|0|
+|m_hitNoise|System.Single|0|
+|m_destroyNoise|System.Single|0|
+|m_triggerPrivateArea|System.Boolean|True|
+|m_autoCreateFragments|System.Boolean|True|
+
+## prop_itemstand_TrophyGoblinShaman: prop_itemstand_TrophyGoblinShaman
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_new|UnityEngine.GameObject|*null*|
+|m_worn|UnityEngine.GameObject|*null*|
+|m_broken|UnityEngine.GameObject|*null*|
+|m_wet|UnityEngine.GameObject|*null*|
+|m_noRoofWear|System.Boolean|True|
+|m_roofCheckOffset|System.Single|0|
+|m_noSupportWear|System.Boolean|True|
+|m_snowDamageImmune|System.Boolean|True|
+|m_ashDamageImmune|System.Boolean|False|
+|m_ashDamageResist|System.Boolean|False|
+|m_burnable|System.Boolean|True|
+|m_supports|System.Boolean|True|
+|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_forceCorrectCOMCalculation|System.Boolean|False|
+|m_staticPosition|System.Boolean|True|
+|m_requiredPersistentEvent|System.String||
+|m_takeDamageIfInsideEvent|System.Boolean|False|
+|m_eventDamage|System.Single|25|
+|m_eventDamageDeviation|System.Single|10|
+|m_snowBuildup|System.Single|0|
+|m_outsideRequiredBiomeDamage|System.Single|25|
+|m_health|System.Single|50|
+|m_minToolTier|System.Int32|0|
+|m_hitNoise|System.Single|0|
+|m_destroyNoise|System.Single|0|
+|m_triggerPrivateArea|System.Boolean|True|
+|m_autoCreateFragments|System.Boolean|True|
+
+## prop_itemstand_TrophyGreydwarf: prop_itemstand_TrophyGreydwarf
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_new|UnityEngine.GameObject|*null*|
+|m_worn|UnityEngine.GameObject|*null*|
+|m_broken|UnityEngine.GameObject|*null*|
+|m_wet|UnityEngine.GameObject|*null*|
+|m_noRoofWear|System.Boolean|True|
+|m_roofCheckOffset|System.Single|0|
+|m_noSupportWear|System.Boolean|True|
+|m_snowDamageImmune|System.Boolean|True|
+|m_ashDamageImmune|System.Boolean|False|
+|m_ashDamageResist|System.Boolean|False|
+|m_burnable|System.Boolean|True|
+|m_supports|System.Boolean|True|
+|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_forceCorrectCOMCalculation|System.Boolean|False|
+|m_staticPosition|System.Boolean|True|
+|m_requiredPersistentEvent|System.String||
+|m_takeDamageIfInsideEvent|System.Boolean|False|
+|m_eventDamage|System.Single|25|
+|m_eventDamageDeviation|System.Single|10|
+|m_snowBuildup|System.Single|0|
+|m_outsideRequiredBiomeDamage|System.Single|25|
+|m_health|System.Single|50|
+|m_minToolTier|System.Int32|0|
+|m_hitNoise|System.Single|0|
+|m_destroyNoise|System.Single|0|
+|m_triggerPrivateArea|System.Boolean|True|
+|m_autoCreateFragments|System.Boolean|True|
+
+## prop_itemstand_TrophyGreydwarfBrute: prop_itemstand_TrophyGreydwarfBrute
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_new|UnityEngine.GameObject|*null*|
+|m_worn|UnityEngine.GameObject|*null*|
+|m_broken|UnityEngine.GameObject|*null*|
+|m_wet|UnityEngine.GameObject|*null*|
+|m_noRoofWear|System.Boolean|True|
+|m_roofCheckOffset|System.Single|0|
+|m_noSupportWear|System.Boolean|True|
+|m_snowDamageImmune|System.Boolean|True|
+|m_ashDamageImmune|System.Boolean|False|
+|m_ashDamageResist|System.Boolean|False|
+|m_burnable|System.Boolean|True|
+|m_supports|System.Boolean|True|
+|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_forceCorrectCOMCalculation|System.Boolean|False|
+|m_staticPosition|System.Boolean|True|
+|m_requiredPersistentEvent|System.String||
+|m_takeDamageIfInsideEvent|System.Boolean|False|
+|m_eventDamage|System.Single|25|
+|m_eventDamageDeviation|System.Single|10|
+|m_snowBuildup|System.Single|0|
+|m_outsideRequiredBiomeDamage|System.Single|25|
+|m_health|System.Single|50|
+|m_minToolTier|System.Int32|0|
+|m_hitNoise|System.Single|0|
+|m_destroyNoise|System.Single|0|
+|m_triggerPrivateArea|System.Boolean|True|
+|m_autoCreateFragments|System.Boolean|True|
+
+## prop_itemstand_TrophySeekerBrute: prop_itemstand_TrophySeekerBrute
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_new|UnityEngine.GameObject|*null*|
+|m_worn|UnityEngine.GameObject|*null*|
+|m_broken|UnityEngine.GameObject|*null*|
+|m_wet|UnityEngine.GameObject|*null*|
+|m_noRoofWear|System.Boolean|True|
+|m_roofCheckOffset|System.Single|0|
+|m_noSupportWear|System.Boolean|True|
+|m_snowDamageImmune|System.Boolean|True|
+|m_ashDamageImmune|System.Boolean|False|
+|m_ashDamageResist|System.Boolean|False|
+|m_burnable|System.Boolean|True|
+|m_supports|System.Boolean|True|
+|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_forceCorrectCOMCalculation|System.Boolean|False|
+|m_staticPosition|System.Boolean|True|
+|m_requiredPersistentEvent|System.String||
+|m_takeDamageIfInsideEvent|System.Boolean|False|
+|m_eventDamage|System.Single|25|
+|m_eventDamageDeviation|System.Single|10|
+|m_snowBuildup|System.Single|0|
+|m_outsideRequiredBiomeDamage|System.Single|25|
+|m_health|System.Single|50|
+|m_minToolTier|System.Int32|0|
+|m_hitNoise|System.Single|0|
+|m_destroyNoise|System.Single|0|
+|m_triggerPrivateArea|System.Boolean|True|
+|m_autoCreateFragments|System.Boolean|True|
+
+## prop_Tankard: prop_Tankard
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_new|UnityEngine.GameObject|*null*|
+|m_worn|UnityEngine.GameObject|*null*|
+|m_broken|UnityEngine.GameObject|*null*|
+|m_wet|UnityEngine.GameObject|*null*|
+|m_noRoofWear|System.Boolean|True|
+|m_roofCheckOffset|System.Single|0|
+|m_noSupportWear|System.Boolean|True|
+|m_snowDamageImmune|System.Boolean|True|
+|m_ashDamageImmune|System.Boolean|False|
+|m_ashDamageResist|System.Boolean|False|
+|m_burnable|System.Boolean|True|
+|m_supports|System.Boolean|True|
+|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_forceCorrectCOMCalculation|System.Boolean|False|
+|m_staticPosition|System.Boolean|True|
+|m_requiredPersistentEvent|System.String||
+|m_takeDamageIfInsideEvent|System.Boolean|False|
+|m_eventDamage|System.Single|25|
+|m_eventDamageDeviation|System.Single|10|
+|m_snowBuildup|System.Single|0|
+|m_outsideRequiredBiomeDamage|System.Single|25|
+|m_health|System.Single|50|
+|m_minToolTier|System.Int32|0|
+|m_hitNoise|System.Single|0|
+|m_destroyNoise|System.Single|0|
+|m_triggerPrivateArea|System.Boolean|True|
+|m_autoCreateFragments|System.Boolean|True|
 
 ## Pukeberries: Pukeberries
 
@@ -21266,7 +21554,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_ashDamageResist|System.Boolean|False|
 |m_burnable|System.Boolean|True|
 |m_supports|System.Boolean|True|
-|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_comOffset|UnityEngine.Vector3|(0.00, 1.00, 0.00)|
 |m_forceCorrectCOMCalculation|System.Boolean|False|
 |m_staticPosition|System.Boolean|True|
 |m_requiredPersistentEvent|System.String||
@@ -21394,7 +21682,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_ashDamageResist|System.Boolean|False|
 |m_burnable|System.Boolean|True|
 |m_supports|System.Boolean|True|
-|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_comOffset|UnityEngine.Vector3|(0.00, 1.00, 0.00)|
 |m_forceCorrectCOMCalculation|System.Boolean|False|
 |m_staticPosition|System.Boolean|True|
 |m_requiredPersistentEvent|System.String||
@@ -21482,7 +21770,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_worn|UnityEngine.GameObject|Worn|
 |m_broken|UnityEngine.GameObject|broken|
 |m_wet|UnityEngine.GameObject|*null*|
-|m_noRoofWear|System.Boolean|False|
+|m_noRoofWear|System.Boolean|True|
 |m_roofCheckOffset|System.Single|0|
 |m_noSupportWear|System.Boolean|True|
 |m_snowDamageImmune|System.Boolean|False|
@@ -21979,7 +22267,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_eventDamageDeviation|System.Single|10|
 |m_snowBuildup|System.Single|0|
 |m_outsideRequiredBiomeDamage|System.Single|25|
-|m_health|System.Single|200|
+|m_health|System.Single|20|
 |m_minToolTier|System.Int32|0|
 |m_hitNoise|System.Single|0|
 |m_destroyNoise|System.Single|0|
@@ -22043,7 +22331,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_eventDamageDeviation|System.Single|10|
 |m_snowBuildup|System.Single|0|
 |m_outsideRequiredBiomeDamage|System.Single|25|
-|m_health|System.Single|400|
+|m_health|System.Single|40|
 |m_minToolTier|System.Int32|0|
 |m_hitNoise|System.Single|0|
 |m_destroyNoise|System.Single|0|
@@ -22107,7 +22395,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_eventDamageDeviation|System.Single|10|
 |m_snowBuildup|System.Single|0|
 |m_outsideRequiredBiomeDamage|System.Single|25|
-|m_health|System.Single|600|
+|m_health|System.Single|200|
 |m_minToolTier|System.Int32|0|
 |m_hitNoise|System.Single|0|
 |m_destroyNoise|System.Single|0|
@@ -22139,7 +22427,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_eventDamageDeviation|System.Single|10|
 |m_snowBuildup|System.Single|0|
 |m_outsideRequiredBiomeDamage|System.Single|25|
-|m_health|System.Single|600|
+|m_health|System.Single|200|
 |m_minToolTier|System.Int32|0|
 |m_hitNoise|System.Single|0|
 |m_destroyNoise|System.Single|0|
@@ -23698,7 +23986,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_ashDamageResist|System.Boolean|False|
 |m_burnable|System.Boolean|True|
 |m_supports|System.Boolean|True|
-|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_comOffset|UnityEngine.Vector3|(0.00, 1.00, 0.00)|
 |m_forceCorrectCOMCalculation|System.Boolean|False|
 |m_staticPosition|System.Boolean|True|
 |m_requiredPersistentEvent|System.String||
@@ -23850,7 +24138,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_worn|UnityEngine.GameObject|Worn|
 |m_broken|UnityEngine.GameObject|Worn|
 |m_wet|UnityEngine.GameObject|*null*|
-|m_noRoofWear|System.Boolean|True|
+|m_noRoofWear|System.Boolean|False|
 |m_roofCheckOffset|System.Single|0|
 |m_noSupportWear|System.Boolean|True|
 |m_snowDamageImmune|System.Boolean|False|
@@ -25458,7 +25746,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_ashDamageResist|System.Boolean|False|
 |m_burnable|System.Boolean|True|
 |m_supports|System.Boolean|True|
-|m_comOffset|UnityEngine.Vector3|(0.00, 0.00, 0.00)|
+|m_comOffset|UnityEngine.Vector3|(0.00, 1.00, 0.00)|
 |m_forceCorrectCOMCalculation|System.Boolean|False|
 |m_staticPosition|System.Boolean|True|
 |m_requiredPersistentEvent|System.String||

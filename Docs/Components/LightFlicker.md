@@ -2426,12 +2426,24 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |m_fadeInDuration|System.Single|0|
 |m_accessibilityBrightnessMultiplier|System.Single|1|
 
+## Pickable_Forestlantern: Point Light
+
+|Field|Type|Default Value|
+|-----|----|-------------|
+|m_flickerIntensity|System.Single|0.3|
+|m_flickerSpeed|System.Single|3|
+|m_movement|System.Single|0.05|
+|m_ttl|System.Single|0|
+|m_fadeDuration|System.Single|0.2|
+|m_fadeInDuration|System.Single|0.1|
+|m_accessibilityBrightnessMultiplier|System.Single|1|
+
 ## Pickable_FrostCoreHanger: Point light
 
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_flickerIntensity|System.Single|0.1|
-|m_flickerSpeed|System.Single|10|
+|m_flickerSpeed|System.Single|1|
 |m_movement|System.Single|0.1|
 |m_ttl|System.Single|0|
 |m_fadeDuration|System.Single|0.2|
@@ -2443,7 +2455,7 @@ The following section headers are in the format `Prefab.name: Component.name`.
 |Field|Type|Default Value|
 |-----|----|-------------|
 |m_flickerIntensity|System.Single|0.1|
-|m_flickerSpeed|System.Single|1|
+|m_flickerSpeed|System.Single|10|
 |m_movement|System.Single|0.1|
 |m_ttl|System.Single|0|
 |m_fadeDuration|System.Single|0.2|

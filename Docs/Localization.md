@@ -163,6 +163,9 @@
 |boss_hive_start|We have gathered.|
 |build_piece_author_built_by|Built by:|
 |build_piece_author_unknown|Unknown|
+|buildui_focuspieces|Focus Pieces|
+|buildui_focustags|Focus Tags|
+|buildui_search|Search|
 |button_a|A|
 |button_b|B|
 |button_back|Back|
@@ -4403,6 +4406,7 @@
 |piece_darkwoodbeam|Darkwood Beam 2 m|
 |piece_darkwoodbeam_26|Darkwood Beam 26°|
 |piece_darkwoodbeam_45|Darkwood Beam 45°|
+|piece_darkwoodbeam_67|Darkwood Beam 67°|
 |piece_darkwoodbeam4|Darkwood Beam 4 m|
 |piece_darkwoodchair|Darkwood Chair|
 |piece_darkwoodchair_description|This chair is padded with furs, suitable for esteemed guests.|
@@ -4790,7 +4794,7 @@
 |piece_scale_halfwall|Scalewood Half Wall|
 |piece_scale_quarterwall|Scalewood Quarter Wall|
 |piece_scale_wall|Scalewood Wall|
-|piece_scale_walls_description|The overlapping wood of these walls provide excellent protection against the elements.|
+|piece_scale_walls_description|The overlapping wood of these walls provides excellent protection against the elements.|
 |piece_sconce|Sconce|
 |piece_sconce_description|Why stick a torch in the ground when you can hang it on your wall?|
 |piece_secretdoor|Hidden Door|
@@ -5130,6 +5134,7 @@
 |report_server_window_header|Report server|
 |report_user_already_reported_header|Already reported|
 |report_user_already_reported_text|You have already reported this user.|
+|report_user_ban_reason|Ban reason: $1|
 |report_user_banned_account|Your account has been banned from playing online, due to breaking the terms of service as listed in the EULA and Code of Conduct. This action has been taken by Coffee Stain Publishing. See the EULA in the bottom left corner for more information.|
 |report_user_banned_account_steam|Your account has been banned from playing on Crossplay servers, due to breaking the terms of service as listed in the EULA and Code of Conduct. This action has been taken by Coffee Stain Publishing. See the EULA in the bottom left corner for more information.|
 |report_user_banned_bodytext_permanentBan|This ban is permanent.|
@@ -5143,6 +5148,7 @@
 |report_user_send_report_send|Send report|
 |report_user_successful_header|Report sent!|
 |report_user_successful_text|Your report has been recorded. It will be acted upon soon.|
+|report_user_warning_received_body|Another player has reported you for your online behaviour. Your actions were deemed to have breached the terms of service as listed in the EULA at valheim.com/eula. Further infractions may result in your account being banned from crossplay.|
 |report_user_window_explanation_text|Chat history and name is automatically included. Please elaborate as to why you are reporting this user in the text window above. Do not include sensitive or irrelevant personal information.|
 |report_user_window_header|Report user|
 |rock_abyssalbarnacle|Abyssal Barnacle|
@@ -5372,6 +5378,7 @@
 |se_yagluth_tooltip|The fallen king lends you his might. A king must have the power to vanquish his foes, just as he must be able to support his people.|
 |settings_3dresolution|3D resolution limit|
 |settings_accessibility|Accessibility|
+|settings_accessibilitybrightness|Brighten dark environments|
 |settings_account|Account|
 |settings_altdodge|Alternative dodge|
 |settings_altkeys|(Alt buttons)|
@@ -5726,6 +5733,7 @@
 |stat_BuiltPiecesNoDebt|Build pieces placed|
 |stat_ConsecutiveDaysSurvivedMax|Max consecutive days survived|
 |stat_CraftFood|Food crafted|
+|stat_DeathByAshlandsLava|Death by Ashlands lava|
 |stat_DeathByAshlandsOcean|Death by Ashlands ocean|
 |stat_DeathByBoat|Death by boat|
 |stat_DeathByBurning|Death by burning|
