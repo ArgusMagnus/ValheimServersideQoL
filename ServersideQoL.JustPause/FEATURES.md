@@ -1,0 +1,1 @@
+- Pause a multiplayer game if all players are sitting down

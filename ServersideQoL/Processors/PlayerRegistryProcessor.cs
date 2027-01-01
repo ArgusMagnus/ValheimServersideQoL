@@ -85,8 +85,13 @@ public sealed class PlayerRegistryProcessor : Processor<ProcessorPrefabInfo<Play
       {
         state.LastEmoteId = emoteId;
         var emote = zdo.Vars.GetEmote();
-        if (emote is not ConfigBase.DisabledEmote)
+        if (emote is ConfigBase.DisabledEmote)
+          state.SetEmote(null);
+        else
+        {
+          state.SetEmote(emote);
           EmoteDetected(state, emote);
+        }
       }
     }
 
@@ -354,6 +359,10 @@ public sealed class PlayerRegistryProcessor : Processor<ProcessorPrefabInfo<Play
       _eitrTimestamp = timestamp;
       return true;
     }
+
+    Emotes? _emote;
+    public override Emotes? Emote => _emote;
+    public void SetEmote(Emotes? emote) => _emote = emote;
 
     ItemDrop? _lastUsedItem;
     public override ItemDrop? LastUsedItem => _lastUsedItem;

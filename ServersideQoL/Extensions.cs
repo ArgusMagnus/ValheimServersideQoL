@@ -85,4 +85,17 @@ public static class Extensions
       instruction.Operand = null;
     }
   }
+
+  extension(ZDOMan instance)
+  {
+    public ZDO CreateNewZDO(ZDOSnapshot snapshot, bool setOwner = true)
+    {
+      var zdo = instance.CreateNewZDO(snapshot.Position, snapshot.Prefab);
+      SingletonCache<ZPackage>.Instance.Load(snapshot.Data);
+      zdo.Deserialize(SingletonCache<ZPackage>.Instance);
+      if (setOwner)
+        zdo.SetOwnerInternal(snapshot.Owner);
+      return zdo;
+    }
+  }
 }

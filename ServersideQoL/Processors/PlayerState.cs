@@ -23,6 +23,11 @@ public abstract class PlayerState
   public abstract int Eitr { get; }
 
   /// <summary>
+  /// Only updated if there is at least one subscriber to <see cref="PlayerRegistryProcessor.EmoteDetected"/>
+  /// </summary>
+  public abstract Emotes? Emote { get; }
+
+  /// <summary>
   /// Only updated if there is at least one subscriber to <see cref="PlayerRegistryProcessor.ItemUsed"/>
   /// or skill level estimation is enabled (<see cref="PlayerRegistryProcessor.EnableSkillLevelEstimation"/>)
   /// </summary>

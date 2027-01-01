@@ -21,6 +21,10 @@ partial class ServersideQoLZDO
       public void UseStamina(float value)
         => InvokeRoutedRPC(_zdo.GetOwner(), _zdo.m_uid, RpcName.Player.UseStamina, parameters: [value]);
 
+      ///// <see cref="Player.UseEitr"/>
+      //public void UseEitr(float value)
+      //  => InvokeRoutedRPC(_zdo.GetOwner(), _zdo.m_uid, RpcName.Player.UseEitr, parameters: [value]);
+
       /// <see cref="Player.TeleportTo(Vector3, Quaternion, bool)"/>
       public void TeleportTo(Vector3 pos, Quaternion rot, bool distantTeleport)
         => InvokeRoutedRPC(_zdo.GetOwner(), _zdo.m_uid, RpcName.Player.TeleportTo, parameters: [pos, rot, distantTeleport]);

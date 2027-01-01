@@ -309,7 +309,7 @@ public sealed partial class ServersideQoLZDO(ZDO zdo) : IEquatable<ServersideQoL
     var owner = ZDO.GetOwner();
     SingletonCache<ZPackage>.Instance.Clear();
     ZDO.Serialize(SingletonCache<ZPackage>.Instance);
-    SingletonCache<ZPackage>.Instance.Size(); // force flush
+    SingletonCache<ZPackage>.Instance.Flush();
 
     var zdo = ZDOMan.instance.CreateNewZDO(pos, prefab);
     SingletonCache<ZPackage>.Instance.SetPos(0);
@@ -330,6 +330,13 @@ public sealed partial class ServersideQoLZDO(ZDO zdo) : IEquatable<ServersideQoL
       szdo.Recreated = Recreated;
     }
     return szdo;
+  }
+
+  public ZDOSnapshot GetSnapshot()
+  {
+    SingletonCache<ZPackage>.Instance.Clear();
+    ZDO.Serialize(SingletonCache<ZPackage>.Instance);
+    return new(ZDO.GetPrefab(), ZDO.GetPosition(), ZDO.GetOwner(), SingletonCache<ZPackage>.Instance.GetArray());
   }
 
   public ServersideQoLZDO Recreate()

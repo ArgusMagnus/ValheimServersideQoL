@@ -31,6 +31,7 @@ public static class RPC
     public static class Player
     {
       public static RpcName UseStamina { get; } = new("UseStamina");
+      //public static RpcName UseEitr { get; } = new("UseEitr"); // not registered in vanilla
       public static RpcName TeleportTo { get; } = new("RPC_TeleportTo");
       public static RpcName OnDeath { get; } = new("OnDeath");
     }
